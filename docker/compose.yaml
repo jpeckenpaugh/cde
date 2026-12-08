@@ -1,0 +1,10 @@
+services:
+  cde:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../config:/app/config:ro
+      - ../docs:/app/docs:ro
+      - ../domains:/app/domains:ro
+    command: ["uv", "run", "pytest"]

@@ -1,0 +1,13 @@
+# Default configuration for Compiled Domain Expertise (CDE)
+
+[project]
+name = "cde"
+version = "0.1.0"
+default_domain = "algebra"
+
+[paths]
+docs_dir = "docs"
+domains_dir = "domains"
+dialogues_dir = "dialogues"
+pptx_dir = "pptx"
+output_dir = "dist"
