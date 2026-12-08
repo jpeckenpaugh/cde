@@ -9,6 +9,7 @@ An architectural specification for the **Quantized Semantic Bottleneck Architect
 
 ## Documentation
 
+- [Compiled Domain Expertise — Draft v1.1 (PDF)](docs/Compiled-Domain-Expertise-Draft-v1.1.pdf) — Published v1.1 draft manuscript.
 - [Full Architectural Specification](docs/specification.md) — Complete CDE, EKC, QSBA, and DIS specification.
 - [Bounded Arithmetic Universe](docs/cde_bounded_arithmetic_universe.md)
 - [Compilation Is Not Generalization](docs/compilation_is_not_generalization.md)
